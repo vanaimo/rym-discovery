@@ -257,7 +257,7 @@
     "artistUrl": "https://rateyourmusic.com/artist/skee-mask",
     "title": "Best of Micro Samples Vol. 2",
     "year": "2026",
-    "releaseDate": "2026",
+    "releaseDate": "23/07/2026",
     "cover": "https://f4.bcbits.com/img/2607794990_10.jpg",
     "rymUrl": "https://rateyourmusic.com/release/album/skee-mask/best-of-micro-samples-vol-2/",
     "bandcampUrl": "https://skeemask.bandcamp.com/album/best-of-micro-samples-vol-2",
@@ -1393,7 +1393,7 @@
     "artistUrl": "https://rateyourmusic.com/artist/dalek",
     "title": "Brilliance of a Falling Moon",
     "year": "2026",
-    "releaseDate": "2026",
+    "releaseDate": "27/03/2026",
     "cover": "https://f4.bcbits.com/img/1964807385_10.jpg",
     "rymUrl": "https://rateyourmusic.com/release/album/dalek/brilliance-of-a-falling-moon/",
     "bandcampUrl": "https://dalek.bandcamp.com/album/brilliance-of-a-falling-moon",
@@ -6092,6 +6092,34 @@
     "isNew": false
   },
   {
+    "id": "peter gabriel___oi",
+    "artist": "Peter Gabriel",
+    "artistUrl": "https://rateyourmusic.com/artist/peter-gabriel",
+    "title": "o\\i",
+    "year": "2026",
+    "releaseDate": "27/11/2026",
+    "cover": "https://f4.bcbits.com/img/3835650499_10.jpg",
+    "rymUrl": "https://rateyourmusic.com/release/album/peter-gabriel/oi/",
+    "bandcampUrl": "https://petergabriel.bandcamp.com/album/o-i",
+    "spotifyUrl": "https://open.spotify.com/search/Peter%20Gabriel%20o%5Ci",
+    "genre": "Rock",
+    "curators": [
+      {
+        "user": "andrea_ballarini",
+        "userUrl": "https://rateyourmusic.com/~andrea_ballarini",
+        "listTitle": "2026",
+        "listUrl": "https://rateyourmusic.com/list/andrea_ballarini/2026/",
+        "favoriteDate": "08/25/2026",
+        "itemId": 87764899,
+        "position": 109
+      }
+    ],
+    "latestItemId": 87764899,
+    "addedOrder": 207,
+    "firstSeen": "2026-11-30T07:12:43.850Z",
+    "isNew": true
+  },
+  {
     "id": "sen being___thank goodness",
     "artist": "Seán Being",
     "artistUrl": "https://rateyourmusic.com/artist/sean-being",
@@ -6115,7 +6143,7 @@
       }
     ],
     "latestItemId": 87728324,
-    "addedOrder": 207,
+    "addedOrder": 208,
     "firstSeen": "2026-11-27T07:46:21.979Z",
     "isNew": false
   },
@@ -6143,9 +6171,9 @@
       }
     ],
     "latestItemId": 87728279,
-    "addedOrder": 208,
+    "addedOrder": 209,
     "firstSeen": "2026-11-29T07:00:18.566Z",
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "amuleto apotropaico___lngua espria",
@@ -6171,7 +6199,7 @@
       }
     ],
     "latestItemId": 87646377,
-    "addedOrder": 209,
+    "addedOrder": 210,
     "firstSeen": "2026-11-28T01:43:53.471Z",
     "isNew": false
   },
@@ -6199,7 +6227,7 @@
       }
     ],
     "latestItemId": 87592666,
-    "addedOrder": 210,
+    "addedOrder": 211,
     "firstSeen": "2026-11-25T07:00:33.370Z",
     "isNew": false
   },
@@ -6214,7 +6242,7 @@
     "rymUrl": "https://rateyourmusic.com/release/album/holiday/spit-sputter-something-else/",
     "bandcampUrl": "https://oholiday.bandcamp.com/album/spit-sputter-something-else",
     "spotifyUrl": "https://open.spotify.com/search/Holiday%20Spit%2C%20sputter%2C%20something%20else",
-    "genre": "",
+    "genre": "Alternative, Pop, Singer-songwriter",
     "curators": [
       {
         "user": "andrea_ballarini",
@@ -6227,7 +6255,7 @@
       }
     ],
     "latestItemId": 87592628,
-    "addedOrder": 211,
+    "addedOrder": 212,
     "firstSeen": "2026-11-28T01:43:53.471Z",
     "isNew": false
   },
@@ -6242,7 +6270,7 @@
     "rymUrl": "https://rateyourmusic.com/release/ep/soccer-committee/am-reworks/",
     "bandcampUrl": "https://soccercommittee.bandcamp.com/album/am-reworks-2",
     "spotifyUrl": "https://open.spotify.com/search/Soccer%20Committee%20AM%20Reworks",
-    "genre": "",
+    "genre": "Experimental, Ambient, Folk",
     "curators": [
       {
         "user": "andrea_ballarini",
@@ -6255,7 +6283,7 @@
       }
     ],
     "latestItemId": 87592465,
-    "addedOrder": 212,
+    "addedOrder": 213,
     "firstSeen": "2026-11-28T01:43:53.471Z",
     "isNew": false
   },
@@ -6270,7 +6298,7 @@
     "rymUrl": "https://rateyourmusic.com/release/album/fupper/nullius/",
     "bandcampUrl": "https://fupper.bandcamp.com/album/nullius",
     "spotifyUrl": "https://open.spotify.com/search/Fupper%20Nullius",
-    "genre": "",
+    "genre": "Alternative, 4track, Wabi-sabi Soundtrack",
     "curators": [
       {
         "user": "andrea_ballarini",
@@ -6283,7 +6311,7 @@
       }
     ],
     "latestItemId": 87592416,
-    "addedOrder": 213,
+    "addedOrder": 214,
     "firstSeen": "2026-11-28T01:43:53.471Z",
     "isNew": false
   },
@@ -6298,7 +6326,7 @@
     "rymUrl": "https://rateyourmusic.com/release/album/iu-takahashi/ipsum/",
     "bandcampUrl": "https://laaps-records.com/album/ipsum",
     "spotifyUrl": "https://open.spotify.com/search/Iu%20Takahashi%20Ipsum",
-    "genre": "",
+    "genre": "Ambient, Electronica, Drone",
     "curators": [
       {
         "user": "andrea_ballarini",
@@ -6311,7 +6339,7 @@
       }
     ],
     "latestItemId": 87592405,
-    "addedOrder": 214,
+    "addedOrder": 215,
     "firstSeen": "2026-11-28T01:43:53.471Z",
     "isNew": false
   },
@@ -6322,11 +6350,11 @@
     "title": "Thanatos",
     "year": "2026",
     "releaseDate": "20/11/2026",
-    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4e/2a/b5/4e2ab59b-9d81-50a7-8f61-87d825ab0a2b/191400100077.png/600x600bb.jpg",
+    "cover": "https://f4.bcbits.com/img/0028398242_10.jpg",
     "rymUrl": "https://rateyourmusic.com/release/album/atlas-sound/thanatos/",
-    "bandcampUrl": null,
+    "bandcampUrl": "https://atlas-sound.bandcamp.com/album/thanatos",
     "spotifyUrl": "https://open.spotify.com/search/Atlas%20Sound%20Thanatos",
-    "genre": "",
+    "genre": "Rock, Alternative, Pop",
     "curators": [
       {
         "user": "andrea_ballarini",
@@ -6339,7 +6367,7 @@
       }
     ],
     "latestItemId": 87589088,
-    "addedOrder": 215,
+    "addedOrder": 216,
     "firstSeen": "2026-11-25T07:00:33.372Z",
     "isNew": false
   },
@@ -6350,11 +6378,11 @@
     "title": "Echo",
     "year": "2026",
     "releaseDate": "18/03/2022",
-    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/2d/66/34/2d663494-1cf5-c0b9-d6f3-7250bf5b56e8/8720693978326.png/600x600bb.jpg",
+    "cover": "https://f4.bcbits.com/img/0787849877_10.jpg",
     "rymUrl": "https://rateyourmusic.com/release/album/ecco2k/echo/",
-    "bandcampUrl": null,
+    "bandcampUrl": "https://kixaena.bandcamp.com/track/ecco2k-echo-kixaena-alt-edit",
     "spotifyUrl": "https://open.spotify.com/search/Ecco2k%20Echo",
-    "genre": "",
+    "genre": "Pop, Black-bandcamp",
     "curators": [
       {
         "user": "andrea_ballarini",
@@ -6376,7 +6404,7 @@
       }
     ],
     "latestItemId": 87486105,
-    "addedOrder": 216,
+    "addedOrder": 217,
     "firstSeen": "2026-11-25T07:00:33.373Z",
     "isNew": false
   },
@@ -6387,11 +6415,11 @@
     "title": "Wandering Away Is Safer Than Getting Lost on Your Own",
     "year": "2026",
     "releaseDate": "17/04/2026",
-    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c6/37/d0/c637d088-420b-875e-a001-410cc3e30157/cover.jpg/600x600bb.jpg",
+    "cover": "https://f4.bcbits.com/img/2710302817_10.jpg",
     "rymUrl": "https://rateyourmusic.com/release/album/giacomo-zanus/wandering-away-is-safer-than-getting-lost-on-your-own/",
-    "bandcampUrl": null,
+    "bandcampUrl": "https://okum.bandcamp.com/album/wandering-away-is-safer-than-getting-lost-on-your-own",
     "spotifyUrl": "https://open.spotify.com/search/Giacomo%20Zanus%20Wandering%20Away%20Is%20Safer%20Than%20Getting%20Lost%20on%20Your%20Own",
-    "genre": "",
+    "genre": "Experimental, Experimental, Improvisation",
     "curators": [
       {
         "user": "andrea_ballarini",
@@ -6404,7 +6432,7 @@
       }
     ],
     "latestItemId": 87458710,
-    "addedOrder": 217,
+    "addedOrder": 218,
     "firstSeen": "2026-11-28T01:43:53.472Z",
     "isNew": false
   },
@@ -6432,7 +6460,7 @@
       }
     ],
     "latestItemId": 87458637,
-    "addedOrder": 218,
+    "addedOrder": 219,
     "firstSeen": "2026-11-28T01:43:53.472Z",
     "isNew": false
   },
@@ -6443,11 +6471,11 @@
     "title": "Oblivion Seekers",
     "year": "2026",
     "releaseDate": "01/05/2026",
-    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e8/af/34/e8af34fb-b8e4-4795-a962-3aba4452f52c/61904.jpg/600x600bb.jpg",
+    "cover": "https://f4.bcbits.com/img/0678608273_10.jpg",
     "rymUrl": "https://rateyourmusic.com/release/album/ben-vida/oblivion-seekers/",
-    "bandcampUrl": null,
+    "bandcampUrl": "https://benvida.bandcamp.com/album/oblivion-seekers",
     "spotifyUrl": "https://open.spotify.com/search/Ben%20Vida%20Oblivion%20Seekers",
-    "genre": "",
+    "genre": "Electronic",
     "curators": [
       {
         "user": "andrea_ballarini",
@@ -6460,7 +6488,7 @@
       }
     ],
     "latestItemId": 87458379,
-    "addedOrder": 219,
+    "addedOrder": 220,
     "firstSeen": "2026-11-28T01:43:53.472Z",
     "isNew": false
   },
@@ -6471,11 +6499,11 @@
     "title": "Warm Ground",
     "year": "2026",
     "releaseDate": "2026",
-    "cover": "https://cdn.sonemic.net/i/150/w/b6926be4ac2a3fb9fbf9f4a8b3273745/15070346",
+    "cover": "https://f4.bcbits.com/img/1546635211_10.jpg",
     "rymUrl": "https://rateyourmusic.com/release/album/tara-cunningham/warm-ground/",
-    "bandcampUrl": null,
+    "bandcampUrl": "https://taracunningham.bandcamp.com/album/warm-ground",
     "spotifyUrl": "https://open.spotify.com/search/Tara%20Cunningham%20Warm%20Ground",
-    "genre": "",
+    "genre": "Experimental, Ambient, Improvisation",
     "curators": [
       {
         "user": "andrea_ballarini",
@@ -6488,7 +6516,7 @@
       }
     ],
     "latestItemId": 87444168,
-    "addedOrder": 220,
+    "addedOrder": 221,
     "firstSeen": "2026-11-25T07:00:33.374Z",
     "isNew": false
   },
@@ -6499,9 +6527,9 @@
     "title": "Premasters",
     "year": "2026",
     "releaseDate": "04/12/2026",
-    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f8/b4/09/f8b409c3-8f0a-c650-c5c0-24e1ececd08d/4255940802528_cover.jpg/600x600bb.jpg",
+    "cover": "https://f4.bcbits.com/img/4162678956_10.jpg",
     "rymUrl": "https://rateyourmusic.com/release/album/premasters/premasters/",
-    "bandcampUrl": null,
+    "bandcampUrl": "https://blacktruffle.bandcamp.com/album/premasters",
     "spotifyUrl": "https://open.spotify.com/search/Premasters%20Premasters",
     "genre": "",
     "curators": [
@@ -6516,7 +6544,7 @@
       }
     ],
     "latestItemId": 87321380,
-    "addedOrder": 221,
+    "addedOrder": 222,
     "firstSeen": "2026-11-28T01:43:53.472Z",
     "isNew": false
   },
@@ -6553,7 +6581,7 @@
       }
     ],
     "latestItemId": 87317450,
-    "addedOrder": 222,
+    "addedOrder": 223,
     "firstSeen": "2026-11-17T07:00:24.488Z",
     "isNew": false
   },
@@ -6590,7 +6618,7 @@
       }
     ],
     "latestItemId": 87317441,
-    "addedOrder": 223,
+    "addedOrder": 224,
     "firstSeen": "2026-11-19T07:13:43.002Z",
     "isNew": false
   },
@@ -6618,7 +6646,7 @@
       }
     ],
     "latestItemId": 87315956,
-    "addedOrder": 224,
+    "addedOrder": 225,
     "firstSeen": "2026-11-25T07:00:33.374Z",
     "isNew": false
   },
@@ -6646,7 +6674,7 @@
       }
     ],
     "latestItemId": 87315931,
-    "addedOrder": 225,
+    "addedOrder": 226,
     "firstSeen": "2026-11-28T01:43:53.473Z",
     "isNew": false
   },
@@ -6657,11 +6685,11 @@
     "title": "Hypnagogia",
     "year": "2026",
     "releaseDate": "12/11/2026",
-    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b1/25/89/b1258905-5baa-36a8-930f-2c6215d913a1/5060165488889.jpg/600x600bb.jpg",
+    "cover": "https://f4.bcbits.com/img/1984532561_10.jpg",
     "rymUrl": "https://rateyourmusic.com/release/album/doris-dana/hypnagogia/",
-    "bandcampUrl": null,
+    "bandcampUrl": "https://somewherepress.bandcamp.com/album/hypnagogia",
     "spotifyUrl": "https://open.spotify.com/search/doris%20dana%20Hypnagogia",
-    "genre": "",
+    "genre": "Experimental, Ambient, Field-recordings",
     "curators": [
       {
         "user": "andrea_ballarini",
@@ -6674,7 +6702,7 @@
       }
     ],
     "latestItemId": 87315908,
-    "addedOrder": 226,
+    "addedOrder": 227,
     "firstSeen": "2026-11-25T07:00:33.375Z",
     "isNew": false
   },
@@ -6702,7 +6730,7 @@
       }
     ],
     "latestItemId": 87315899,
-    "addedOrder": 227,
+    "addedOrder": 228,
     "firstSeen": "2026-11-28T01:43:53.473Z",
     "isNew": false
   },
@@ -6730,7 +6758,7 @@
       }
     ],
     "latestItemId": 87286661,
-    "addedOrder": 228,
+    "addedOrder": 229,
     "firstSeen": "2026-11-09T07:01:08.005Z",
     "isNew": false
   },
@@ -6758,7 +6786,7 @@
       }
     ],
     "latestItemId": 87259266,
-    "addedOrder": 229,
+    "addedOrder": 230,
     "firstSeen": "2026-11-25T07:00:33.375Z",
     "isNew": false
   },
@@ -6769,11 +6797,11 @@
     "title": "Carrots",
     "year": "2026",
     "releaseDate": "05/11/2026",
-    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4b/b9/52/4bb95266-d37f-0b3e-9162-30eb2624c8fa/5060165488902.jpg/600x600bb.jpg",
+    "cover": "https://f4.bcbits.com/img/0499492258_10.jpg",
     "rymUrl": "https://rateyourmusic.com/release/album/u_e/carrots/",
-    "bandcampUrl": null,
+    "bandcampUrl": "https://ullastraus.bandcamp.com/album/carrots",
     "spotifyUrl": "https://open.spotify.com/search/U.e.%20Carrots",
-    "genre": "",
+    "genre": "Experimental Rock, Psychedelic Rock, Lo-fi",
     "curators": [
       {
         "user": "andrea_ballarini",
@@ -6795,7 +6823,7 @@
       }
     ],
     "latestItemId": 87259256,
-    "addedOrder": 230,
+    "addedOrder": 231,
     "firstSeen": "2026-11-25T07:00:33.375Z",
     "isNew": false
   },
@@ -6823,7 +6851,7 @@
       }
     ],
     "latestItemId": 87242524,
-    "addedOrder": 231,
+    "addedOrder": 232,
     "firstSeen": "2026-11-28T01:43:53.474Z",
     "isNew": false
   },
@@ -6834,9 +6862,9 @@
     "title": "The Cut of Your Jib",
     "year": "2026",
     "releaseDate": "2026",
-    "cover": "https://cdn.sonemic.net/i/150/w/bed18ccadd73a6923af111b865896a40/14985942",
+    "cover": "https://f4.bcbits.com/img/4193855339_10.jpg",
     "rymUrl": "https://rateyourmusic.com/release/album/a-nice-noise/the-cut-of-your-jib/",
-    "bandcampUrl": null,
+    "bandcampUrl": "https://okum.bandcamp.com/album/the-cut-of-your-jib",
     "spotifyUrl": "https://open.spotify.com/search/A%20Nice%20Noise%20The%20Cut%20of%20Your%20Jib",
     "genre": "",
     "curators": [
@@ -6851,7 +6879,7 @@
       }
     ],
     "latestItemId": 86811774,
-    "addedOrder": 232,
+    "addedOrder": 233,
     "firstSeen": "2026-11-28T01:43:53.474Z",
     "isNew": false
   },
@@ -6862,11 +6890,11 @@
     "title": "Landlocked",
     "year": "2026 [Compilation]",
     "releaseDate": "2026 [Compilation]",
-    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5a/9c/68/5a9c686b-0bad-b785-2387-b7dd271f67df/cover.jpg/600x600bb.jpg",
+    "cover": "https://f4.bcbits.com/img/3801066789_10.jpg",
     "rymUrl": "https://rateyourmusic.com/release/comp/hallucinator/landlocked-2/",
-    "bandcampUrl": null,
+    "bandcampUrl": "https://nmbrs.bandcamp.com/album/landlocked",
     "spotifyUrl": "https://open.spotify.com/search/Hallucinator%20Landlocked",
-    "genre": "",
+    "genre": "Metal, Black Metal, Death Metal",
     "curators": [
       {
         "user": "andrea_ballarini",
@@ -6879,7 +6907,7 @@
       }
     ],
     "latestItemId": 86679025,
-    "addedOrder": 233,
+    "addedOrder": 234,
     "firstSeen": "2026-11-28T01:43:53.474Z",
     "isNew": false
   },
@@ -6890,11 +6918,11 @@
     "title": "Autosmile",
     "year": "2026 [Single]",
     "releaseDate": "2026 [Single]",
-    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/96/bf/09/96bf09cb-e1e0-32c0-44bc-ab2e443dcb4d/191400091078.png/600x600bb.jpg",
+    "cover": "https://f4.bcbits.com/img/0891238747_10.jpg",
     "rymUrl": "https://rateyourmusic.com/release/single/_/autosmile/",
-    "bandcampUrl": null,
+    "bandcampUrl": "https://atsongs.bandcamp.com/album/autosmile",
     "spotifyUrl": "https://open.spotify.com/search/%40%20Autosmile",
-    "genre": "",
+    "genre": "Electronic, Compilation, Pony",
     "curators": [
       {
         "user": "andrea_ballarini",
@@ -6907,7 +6935,7 @@
       }
     ],
     "latestItemId": 86570255,
-    "addedOrder": 234,
+    "addedOrder": 235,
     "firstSeen": "2026-11-25T07:00:33.376Z",
     "isNew": false
   },
@@ -6918,11 +6946,11 @@
     "title": "Rumspringa",
     "year": "2026",
     "releaseDate": "05/10/2010",
-    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ab/41/01/ab41019e-1c69-d88d-e93d-24399a57212d/192641091414.jpg/600x600bb.jpg",
+    "cover": "https://f4.bcbits.com/img/0086190086_10.jpg",
     "rymUrl": "https://rateyourmusic.com/release/album/ear/rumspringa/",
-    "bandcampUrl": null,
+    "bandcampUrl": "https://earmusic5.bandcamp.com/album/rumspringa",
     "spotifyUrl": "https://open.spotify.com/search/ear%20Rumspringa",
-    "genre": "",
+    "genre": "Electronic, Black-bandcamp, #house",
     "curators": [
       {
         "user": "andrea_ballarini",
@@ -6944,7 +6972,7 @@
       }
     ],
     "latestItemId": 86354795,
-    "addedOrder": 235,
+    "addedOrder": 236,
     "firstSeen": "2026-11-28T01:43:55.916Z",
     "isNew": false
   },
@@ -6954,12 +6982,12 @@
     "artistUrl": "https://rateyourmusic.com/artist/the-cats-miaow",
     "title": "When You Smiled and Turned Away",
     "year": "2026",
-    "releaseDate": "2026",
-    "cover": "https://cdn.sonemic.net/i/150/w/5d899409b5eba45b5e38f6e47fff09db/14945020",
+    "releaseDate": "23/10/2026",
+    "cover": "https://f4.bcbits.com/img/3072064188_10.jpg",
     "rymUrl": "https://rateyourmusic.com/release/album/the-cats-miaow/when-you-smiled-and-turned-away/",
-    "bandcampUrl": null,
+    "bandcampUrl": "https://thecatsmiaow.bandcamp.com/album/when-you-smiled-and-turned-away",
     "spotifyUrl": "https://open.spotify.com/search/The%20Cat's%20Miaow%20When%20You%20Smiled%20and%20Turned%20Away",
-    "genre": "",
+    "genre": "Alternative, Indie, Indie Pop",
     "curators": [
       {
         "user": "andrea_ballarini",
@@ -6972,7 +7000,7 @@
       }
     ],
     "latestItemId": 86128270,
-    "addedOrder": 236,
+    "addedOrder": 237,
     "firstSeen": "2026-11-28T01:43:55.916Z",
     "isNew": false
   },
@@ -6983,11 +7011,11 @@
     "title": "Cerulean",
     "year": "2026",
     "releaseDate": "13/02/2026",
-    "cover": "https://cdn.sonemic.net/i/150/w/b89023b680451253d3dcd4ec906e93e0/13969716",
+    "cover": "https://f4.bcbits.com/img/0617852970_10.jpg",
     "rymUrl": "https://rateyourmusic.com/release/album/danny-l-harle/cerulean/",
-    "bandcampUrl": null,
+    "bandcampUrl": "https://dannylharle.bandcamp.com/album/cerulean",
     "spotifyUrl": "https://open.spotify.com/search/Danny%20L%20Harle%20Cerulean",
-    "genre": "",
+    "genre": "Electronic",
     "curators": [
       {
         "user": "andrea_ballarini",
@@ -7000,7 +7028,7 @@
       }
     ],
     "latestItemId": 86128252,
-    "addedOrder": 237,
+    "addedOrder": 238,
     "firstSeen": "2026-11-28T01:43:55.916Z",
     "isNew": false
   },
@@ -7011,11 +7039,11 @@
     "title": "African Skies",
     "year": "2025",
     "releaseDate": "07/11/2025",
-    "cover": "https://cdn.sonemic.net/i/150/w/9846e62891dfd1555ee29ece2cdbdb79/14243940",
+    "cover": "https://f4.bcbits.com/img/0477875146_10.jpg",
     "rymUrl": "https://rateyourmusic.com/release/album/kelan-phil-cohran-and-legacy/african-skies-1/",
-    "bandcampUrl": null,
+    "bandcampUrl": "https://kelanphilcohranlegacy.bandcamp.com/album/african-skies",
     "spotifyUrl": "https://open.spotify.com/search/Kelan%20Phil%20Cohran%20and%20Legacy%20African%20Skies",
-    "genre": "",
+    "genre": "Jazz",
     "curators": [
       {
         "user": "andrea_ballarini",
@@ -7028,7 +7056,7 @@
       }
     ],
     "latestItemId": 86128184,
-    "addedOrder": 238,
+    "addedOrder": 239,
     "firstSeen": "2026-11-28T01:43:55.916Z",
     "isNew": false
   },
@@ -7039,11 +7067,11 @@
     "title": "Last Forever",
     "year": "2026 [Compilation]",
     "releaseDate": "2026 [Compilation]",
-    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/c3/55/d8/c355d8ca-1b56-e758-7fc2-f27707d8e9cc/00050087368944.rgb.jpg/600x600bb.jpg",
+    "cover": "https://f4.bcbits.com/img/2942738818_10.jpg",
     "rymUrl": "https://rateyourmusic.com/release/comp/evie/last-forever/",
-    "bandcampUrl": null,
+    "bandcampUrl": "https://sedessaisirpublishing.bandcamp.com/album/last-forever",
     "spotifyUrl": "https://open.spotify.com/search/Evie%20Last%20Forever",
-    "genre": "",
+    "genre": "Folk, Singer-songwriter, Americana",
     "curators": [
       {
         "user": "andrea_ballarini",
@@ -7056,7 +7084,7 @@
       }
     ],
     "latestItemId": 86016095,
-    "addedOrder": 239,
+    "addedOrder": 240,
     "firstSeen": "2026-11-28T01:43:55.916Z",
     "isNew": false
   },
@@ -7067,11 +7095,11 @@
     "title": "Lights On",
     "year": "2026",
     "releaseDate": "25/09/2026",
-    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fd/0d/c0/fd0dc089-4a78-d3f9-208c-a465bedc71ec/885288263763.jpg/600x600bb.jpg",
+    "cover": "https://f4.bcbits.com/img/1999172499_10.jpg",
     "rymUrl": "https://rateyourmusic.com/release/album/harmony-index/lights-on/",
-    "bandcampUrl": null,
+    "bandcampUrl": "https://harmonyindexmp3.bandcamp.com/album/lights-on",
     "spotifyUrl": "https://open.spotify.com/search/Harmony%20Index%20Lights%20On",
-    "genre": "",
+    "genre": "Experimental",
     "curators": [
       {
         "user": "andrea_ballarini",
@@ -7084,7 +7112,7 @@
       }
     ],
     "latestItemId": 85986687,
-    "addedOrder": 240,
+    "addedOrder": 241,
     "firstSeen": "2026-11-25T07:00:36.009Z",
     "isNew": false
   },
@@ -7095,11 +7123,11 @@
     "title": "Aquario",
     "year": "2026",
     "releaseDate": "15/05/2026",
-    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/00/b0/7e/00b07e88-2982-e6f9-7531-986b78b7cf88/cover.jpg/600x600bb.jpg",
+    "cover": "https://f4.bcbits.com/img/4157983781_10.jpg",
     "rymUrl": "https://rateyourmusic.com/release/album/altro/aquario/",
-    "bandcampUrl": null,
+    "bandcampUrl": "https://altropunk.bandcamp.com/album/aquario",
     "spotifyUrl": "https://open.spotify.com/search/Altro%20Aquario",
-    "genre": "",
+    "genre": "Alternative",
     "curators": [
       {
         "user": "andrea_ballarini",
@@ -7112,7 +7140,7 @@
       }
     ],
     "latestItemId": 85928374,
-    "addedOrder": 241,
+    "addedOrder": 242,
     "firstSeen": "2026-11-28T01:43:55.917Z",
     "isNew": false
   },
@@ -7140,7 +7168,7 @@
       }
     ],
     "latestItemId": 85915792,
-    "addedOrder": 242,
+    "addedOrder": 243,
     "firstSeen": "2026-10-01T22:01:12.393Z",
     "isNew": false
   },
@@ -7151,11 +7179,11 @@
     "title": "1989–1992",
     "year": "2026 [Compilation]",
     "releaseDate": "2026 [Compilation]",
-    "cover": "https://cdn.sonemic.net/i/150/w/448da26a94eaa8e25668163338565b7d/15057171",
+    "cover": "https://f4.bcbits.com/img/3025350476_10.jpg",
     "rymUrl": "https://rateyourmusic.com/release/comp/sea-horses/1989–1992/",
-    "bandcampUrl": null,
+    "bandcampUrl": "https://goatytapes.bandcamp.com/album/1989-1992",
     "spotifyUrl": "https://open.spotify.com/search/Sea%20Horses%201989%E2%80%931992",
-    "genre": "",
+    "genre": "Folk, Shoegaze Folk, Dreampop",
     "curators": [
       {
         "user": "andrea_ballarini",
@@ -7168,7 +7196,7 @@
       }
     ],
     "latestItemId": 85897404,
-    "addedOrder": 243,
+    "addedOrder": 244,
     "firstSeen": "2026-11-28T01:43:55.917Z",
     "isNew": false
   },
@@ -7179,7 +7207,7 @@
     "title": "Lucy miró al mundo y notó que está girando",
     "year": "2026",
     "releaseDate": "03/09/2026",
-    "cover": "https://cdn.sonemic.net/i/150/w/c6fe34870fe84e74dbec8f61be373931/14936217",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8e/a8/0e/8ea80e1d-b83b-30ca-237a-642820a00c6c/075679561459.jpg/600x600bb.jpg",
     "rymUrl": "https://rateyourmusic.com/release/album/akriila/lucy-miro-al-mundo-y-noto-que-esta-girando/",
     "bandcampUrl": null,
     "spotifyUrl": "https://open.spotify.com/search/AKRIILA%20Lucy%20mir%C3%B3%20al%20mundo%20y%20not%C3%B3%20que%20est%C3%A1%20girando",
@@ -7196,7 +7224,7 @@
       }
     ],
     "latestItemId": 85781172,
-    "addedOrder": 244,
+    "addedOrder": 245,
     "firstSeen": "2026-11-28T01:43:55.917Z",
     "isNew": false
   },
@@ -7207,7 +7235,7 @@
     "title": "Yours Sincerely",
     "year": "2026",
     "releaseDate": "11/09/2026",
-    "cover": "https://cdn.sonemic.net/i/150/w/ea4627d3999de1579858d5c7a48d55bf/14625902",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/59/95/68/599568ed-1b54-3254-43c1-660bf30fa4f2/66036.jpg/600x600bb.jpg",
     "rymUrl": "https://rateyourmusic.com/release/album/細野晴臣/yours-sincerely/",
     "bandcampUrl": null,
     "spotifyUrl": "https://open.spotify.com/search/%E7%B4%B0%E9%87%8E%E6%99%B4%E8%87%A3%20%5BHaruomi%20Hosono%5D%20Yours%20Sincerely",
@@ -7224,7 +7252,7 @@
       }
     ],
     "latestItemId": 85718658,
-    "addedOrder": 245,
+    "addedOrder": 246,
     "firstSeen": "2026-11-28T01:43:55.917Z",
     "isNew": false
   },
@@ -7235,11 +7263,11 @@
     "title": "Put Rings on All My Fingers to Weigh Down My Hands",
     "year": "2026 [EP]",
     "releaseDate": "2026 [EP]",
-    "cover": "https://cdn.sonemic.net/i/150/w/9693f8a9c736484bcd7b525d3844ea79/14876207",
+    "cover": "https://f4.bcbits.com/img/3958720462_10.jpg",
     "rymUrl": "https://rateyourmusic.com/release/ep/curbside-lambsear/put-rings-on-all-my-fingers-to-weigh-down-my-hands/",
-    "bandcampUrl": null,
+    "bandcampUrl": "https://curbsidelambsear.bandcamp.com/album/put-rings-on-all-my-fingers-to-weigh-down-my-hands",
     "spotifyUrl": "https://open.spotify.com/search/Curbside%20Lambsear%20Put%20Rings%20on%20All%20My%20Fingers%20to%20Weigh%20Down%20My%20Hands",
-    "genre": "",
+    "genre": "Experimental",
     "curators": [
       {
         "user": "andrea_ballarini",
@@ -7252,7 +7280,7 @@
       }
     ],
     "latestItemId": 85698159,
-    "addedOrder": 246,
+    "addedOrder": 247,
     "firstSeen": "2026-11-28T01:43:55.917Z",
     "isNew": false
   },
@@ -7263,11 +7291,11 @@
     "title": "From the Toolkit of Lovers",
     "year": "2026",
     "releaseDate": "23/10/2026",
-    "cover": "https://cdn.sonemic.net/i/150/w/3552e28e6688953e64a8dc1a99bb04bb/15025159",
+    "cover": "https://f4.bcbits.com/img/1155219076_10.jpg",
     "rymUrl": "https://rateyourmusic.com/release/album/loidis/from-the-toolkit-of-lovers/",
-    "bandcampUrl": null,
+    "bandcampUrl": "https://huercosplonk.bandcamp.com/album/from-the-toolkit-of-lovers",
     "spotifyUrl": "https://open.spotify.com/search/Loidis%20From%20the%20Toolkit%20of%20Lovers",
-    "genre": "",
+    "genre": "Rock, Christian, Acoustic Rock",
     "curators": [
       {
         "user": "andrea_ballarini",
@@ -7289,7 +7317,7 @@
       }
     ],
     "latestItemId": 85695069,
-    "addedOrder": 247,
+    "addedOrder": 248,
     "firstSeen": "2026-11-25T07:00:36.010Z",
     "isNew": false
   },
@@ -7317,7 +7345,7 @@
       }
     ],
     "latestItemId": 85694927,
-    "addedOrder": 248,
+    "addedOrder": 249,
     "firstSeen": "2026-10-01T22:01:12.395Z",
     "isNew": false
   },
@@ -7328,11 +7356,11 @@
     "title": "Everything You Give Away",
     "year": "2026",
     "releaseDate": "11/08/2026",
-    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e3/2c/a7/e32ca7c4-846c-fa7b-f7ed-17066c02c009/820233709729.jpg/600x600bb.jpg",
+    "cover": "https://f4.bcbits.com/img/1348792923_10.jpg",
     "rymUrl": "https://rateyourmusic.com/release/album/pablos-eye/everything-you-give-away/",
-    "bandcampUrl": null,
+    "bandcampUrl": "https://stroomtv.bandcamp.com/album/everything-you-give-away",
     "spotifyUrl": "https://open.spotify.com/search/Pablo's%20Eye%20Everything%20You%20Give%20Away",
-    "genre": "",
+    "genre": "Experimental, Ambient, Atmospheric",
     "curators": [
       {
         "user": "andrea_ballarini",
@@ -7345,7 +7373,7 @@
       }
     ],
     "latestItemId": 85599863,
-    "addedOrder": 249,
+    "addedOrder": 250,
     "firstSeen": "2026-11-25T07:00:36.010Z",
     "isNew": false
   },
@@ -7355,12 +7383,12 @@
     "artistUrl": "https://rateyourmusic.com/artist/slowfoam",
     "title": "Night Rider",
     "year": "2026",
-    "releaseDate": "2026",
-    "cover": "https://cdn.sonemic.net/i/150/w/08912ed65292f8634d7f191b005e0e62/15004594",
+    "releaseDate": "04/09/2026",
+    "cover": "https://f4.bcbits.com/img/0438732305_10.jpg",
     "rymUrl": "https://rateyourmusic.com/release/album/slowfoam/night-rider/",
-    "bandcampUrl": null,
+    "bandcampUrl": "https://slowfoam.bandcamp.com/album/night-rider",
     "spotifyUrl": "https://open.spotify.com/search/Slowfoam%20Night%20Rider",
-    "genre": "",
+    "genre": "Experimental, Ambient, Electronic",
     "curators": [
       {
         "user": "andrea_ballarini",
@@ -7373,7 +7401,7 @@
       }
     ],
     "latestItemId": 85563419,
-    "addedOrder": 250,
+    "addedOrder": 251,
     "firstSeen": "2026-11-25T07:00:36.011Z",
     "isNew": false
   },
@@ -7419,7 +7447,7 @@
       }
     ],
     "latestItemId": 87057019,
-    "addedOrder": 251,
+    "addedOrder": 252,
     "firstSeen": "2026-10-01T22:01:12.396Z",
     "isNew": false
   },
@@ -7447,7 +7475,7 @@
       }
     ],
     "latestItemId": 85474693,
-    "addedOrder": 252,
+    "addedOrder": 253,
     "firstSeen": "2026-11-25T07:00:36.011Z",
     "isNew": false
   },
@@ -7458,11 +7486,11 @@
     "title": "Passing the Cup of Sorrows",
     "year": "2026",
     "releaseDate": "23/10/2026",
-    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f4/1f/38/f41f381d-2aea-eca5-b195-7e68efa4c0c1/67417.jpg/600x600bb.jpg",
+    "cover": "https://f4.bcbits.com/img/0595498348_10.jpg",
     "rymUrl": "https://rateyourmusic.com/release/album/william-basinski/passing-the-cup-of-sorrows/",
-    "bandcampUrl": null,
+    "bandcampUrl": "https://williambasinski.bandcamp.com/album/passing-the-cup-of-sorrows",
     "spotifyUrl": "https://open.spotify.com/search/William%20Basinski%20Passing%20the%20Cup%20of%20Sorrows",
-    "genre": "",
+    "genre": "Experimental",
     "curators": [
       {
         "user": "andrea_ballarini",
@@ -7475,7 +7503,7 @@
       }
     ],
     "latestItemId": 85474188,
-    "addedOrder": 253,
+    "addedOrder": 254,
     "firstSeen": "2026-11-28T01:43:55.918Z",
     "isNew": false
   },
@@ -7486,11 +7514,11 @@
     "title": "Linda's Head",
     "year": "2026",
     "releaseDate": "02/10/2026",
-    "cover": "https://cdn.sonemic.net/i/150/w/a09385046e726e4f4f56c1ecdd9d879d/14897119",
+    "cover": "https://f4.bcbits.com/img/0233762832_10.jpg",
     "rymUrl": "https://rateyourmusic.com/release/album/helen/lindas-head/",
-    "bandcampUrl": null,
+    "bandcampUrl": "https://grouper.bandcamp.com/album/lindas-head",
     "spotifyUrl": "https://open.spotify.com/search/Helen%20Linda's%20Head",
-    "genre": "",
+    "genre": "Experimental, Noise, Musique Concrete",
     "curators": [
       {
         "user": "andrea_ballarini",
@@ -7512,7 +7540,7 @@
       }
     ],
     "latestItemId": 85474097,
-    "addedOrder": 254,
+    "addedOrder": 255,
     "firstSeen": "2026-11-25T07:00:36.011Z",
     "isNew": false
   },
@@ -7522,12 +7550,12 @@
     "artistUrl": "https://rateyourmusic.com/artist/arab-strap",
     "title": "Half-Told Tales",
     "year": "2026",
-    "releaseDate": "2026",
-    "cover": "https://cdn.sonemic.net/i/150/w/328082e12326132a7e8b2a0ac3c58db1/14639619",
+    "releaseDate": "01/09/2026",
+    "cover": "https://f4.bcbits.com/img/3679184267_10.jpg",
     "rymUrl": "https://rateyourmusic.com/release/album/arab-strap/half-told-tales/",
-    "bandcampUrl": null,
+    "bandcampUrl": "https://arabstrapband.bandcamp.com/album/half-told-tales",
     "spotifyUrl": "https://open.spotify.com/search/Arab%20Strap%20Half-Told%20Tales",
-    "genre": "",
+    "genre": "Alternative, Pop, Sad",
     "curators": [
       {
         "user": "andrea_ballarini",
@@ -7540,34 +7568,6 @@
       }
     ],
     "latestItemId": 85412844,
-    "addedOrder": 255,
-    "firstSeen": "2026-11-28T01:43:55.919Z",
-    "isNew": false
-  },
-  {
-    "id": "loren connorsdavid grubbs___somewhere in the wind",
-    "artist": "Loren ConnorsDavid Grubbs",
-    "artistUrl": "https://rateyourmusic.com/artist/loren-connors",
-    "title": "Somewhere in the Wind",
-    "year": "2026",
-    "releaseDate": "2026",
-    "cover": "https://cdn.sonemic.net/i/150/w/e8eca3cbcda9467f269d59743dcd8e96/14630645",
-    "rymUrl": "https://rateyourmusic.com/release/album/loren-connors-david-grubbs/somewhere-in-the-wind/",
-    "bandcampUrl": null,
-    "spotifyUrl": "https://open.spotify.com/search/Loren%20ConnorsDavid%20Grubbs%20Somewhere%20in%20the%20Wind",
-    "genre": "",
-    "curators": [
-      {
-        "user": "andrea_ballarini",
-        "userUrl": "https://rateyourmusic.com/~andrea_ballarini",
-        "listTitle": "2026",
-        "listUrl": "https://rateyourmusic.com/list/andrea_ballarini/2026/",
-        "favoriteDate": "08/25/2026",
-        "itemId": 85362165,
-        "position": 59
-      }
-    ],
-    "latestItemId": 85362165,
     "addedOrder": 256,
     "firstSeen": "2026-11-28T01:43:55.919Z",
     "isNew": false
@@ -7607,11 +7607,11 @@
     "title": "Cold Water Music",
     "year": "1999",
     "releaseDate": "11/10/1999",
-    "cover": "https://cdn.sonemic.net/i/150/w/df79832dca0431d3612338e7524aff52/10555850",
+    "cover": "https://f4.bcbits.com/img/3716404942_10.jpg",
     "rymUrl": "https://rateyourmusic.com/release/album/aim/cold-water-music/",
-    "bandcampUrl": null,
+    "bandcampUrl": "https://aim1970.bandcamp.com/album/cold-water-music-remastered",
     "spotifyUrl": "https://open.spotify.com/search/Aim%20Cold%20Water%20Music",
-    "genre": "",
+    "genre": "Electronic, House, Techno",
     "curators": [
       {
         "user": "Alan.Ongaro",
@@ -7635,11 +7635,11 @@
     "title": "Hinterland",
     "year": "2002",
     "releaseDate": "29/10/2007",
-    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music/0c/c6/e7/mzi.ikasxguv.jpg/600x600bb.jpg",
+    "cover": "https://f4.bcbits.com/img/1988673822_10.jpg",
     "rymUrl": "https://rateyourmusic.com/release/album/aim/hinterland/",
-    "bandcampUrl": null,
+    "bandcampUrl": "https://aim1970.bandcamp.com/album/hinterland-remastered",
     "spotifyUrl": "https://open.spotify.com/search/Aim%20Hinterland",
-    "genre": "",
+    "genre": "Electronic, House, Techno",
     "curators": [
       {
         "user": "Alan.Ongaro",
@@ -7662,8 +7662,8 @@
     "artistUrl": "https://rateyourmusic.com/artist/aim",
     "title": "Flight 602",
     "year": "2006",
-    "releaseDate": "2006",
-    "cover": "https://cdn.sonemic.net/i/150/w/6f69dae4c13653c43e455007579c84dd/1743497",
+    "releaseDate": "18/09/2006",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music/23/a7/2a/mzi.zhqmnfye.jpg/600x600bb.jpg",
     "rymUrl": "https://rateyourmusic.com/release/album/aim/flight-602/",
     "bandcampUrl": null,
     "spotifyUrl": "https://open.spotify.com/search/Aim%20Flight%20602",
@@ -7719,7 +7719,7 @@
     "title": "The Impossible Thrill",
     "year": "2001",
     "releaseDate": "20/03/2001",
-    "cover": "https://cdn.sonemic.net/i/150/w/798bcfe80d8587a14c39c2b5dc0d5a97/1253586",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/62/63/aa/6263aa4b-bff4-0e06-b34f-1ad5a60dc94d/00724385069352.jpg/600x600bb.jpg",
     "rymUrl": "https://rateyourmusic.com/release/album/alpha/the-impossible-thrill/",
     "bandcampUrl": null,
     "spotifyUrl": "https://open.spotify.com/search/Alpha%20The%20Impossible%20Thrill",
@@ -7747,11 +7747,11 @@
     "title": "Stargazing",
     "year": "2003",
     "releaseDate": "24/03/2004",
-    "cover": "https://cdn.sonemic.net/i/150/w/f7bc694d9222a02eff240bcae84221d2/1253585",
+    "cover": "https://f4.bcbits.com/img/1898450109_10.jpg",
     "rymUrl": "https://rateyourmusic.com/release/album/alpha/stargazing/",
-    "bandcampUrl": null,
+    "bandcampUrl": "https://alphaheaven.bandcamp.com/track/stargazing",
     "spotifyUrl": "https://open.spotify.com/search/Alpha%20Stargazing",
-    "genre": "",
+    "genre": "Ambient, Electronic, Trance",
     "curators": [
       {
         "user": "Alan.Ongaro",
@@ -7774,12 +7774,12 @@
     "artistUrl": "https://rateyourmusic.com/artist/alpha",
     "title": "The Sky Is Mine",
     "year": "2007",
-    "releaseDate": "2007",
-    "cover": "https://cdn.sonemic.net/i/150/w/de816e0968c890891f0030696f893fa8/4364201",
+    "releaseDate": "18/09/2007",
+    "cover": "https://f4.bcbits.com/img/1898450109_10.jpg",
     "rymUrl": "https://rateyourmusic.com/release/album/alpha/the-sky-is-mine/",
-    "bandcampUrl": null,
+    "bandcampUrl": "https://alphaheaven.bandcamp.com/album/the-sky-is-mine",
     "spotifyUrl": "https://open.spotify.com/search/Alpha%20The%20Sky%20Is%20Mine",
-    "genre": "",
+    "genre": "Ambient, Electronic, Trance",
     "curators": [
       {
         "user": "Alan.Ongaro",
@@ -7802,12 +7802,12 @@
     "artistUrl": "https://rateyourmusic.com/artist/amon-tobin",
     "title": "Permutation",
     "year": "1998",
-    "releaseDate": "1998",
-    "cover": "https://cdn.sonemic.net/i/150/w/9efd6d3e735c97366c9b7e78dfdcba50/11114082",
+    "releaseDate": "01/06/1998",
+    "cover": "https://f4.bcbits.com/img/1983715436_10.jpg",
     "rymUrl": "https://rateyourmusic.com/release/album/amon-tobin/permutation/",
-    "bandcampUrl": null,
+    "bandcampUrl": "https://music.amontobin.com/album/permutation",
     "spotifyUrl": "https://open.spotify.com/search/Amon%20Tobin%20Permutation",
-    "genre": "",
+    "genre": "Ambient, Electronic, Downtempo",
     "curators": [
       {
         "user": "Alan.Ongaro",
@@ -7830,12 +7830,12 @@
     "artistUrl": "https://rateyourmusic.com/artist/amon-tobin",
     "title": "Out From Out Where",
     "year": "2002",
-    "releaseDate": "2002",
-    "cover": "https://cdn.sonemic.net/i/150/w/34f0002037bc71ba633b14d8d6404388/10051555",
+    "releaseDate": "01/01/2011",
+    "cover": "https://f4.bcbits.com/img/0191890494_10.jpg",
     "rymUrl": "https://rateyourmusic.com/release/album/amon-tobin/out-from-out-where/",
-    "bandcampUrl": null,
+    "bandcampUrl": "https://music.amontobin.com/album/out-from-out-where",
     "spotifyUrl": "https://open.spotify.com/search/Amon%20Tobin%20Out%20From%20Out%20Where",
-    "genre": "",
+    "genre": "Ambient, Electronic, Downtempo",
     "curators": [
       {
         "user": "Alan.Ongaro",
@@ -7859,11 +7859,11 @@
     "title": "Sprinkler",
     "year": "1999",
     "releaseDate": "01/01/1999",
-    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/13/aa/01/13aa01fc-eead-80e6-628e-9abf54a1a682/193483971261.jpg/600x600bb.jpg",
+    "cover": "https://f4.bcbits.com/img/1126805298_10.jpg",
     "rymUrl": "https://rateyourmusic.com/release/album/amstrong/sprinkler/",
-    "bandcampUrl": null,
+    "bandcampUrl": "https://valosalo.bandcamp.com/album/amstrong-sprinkler",
     "spotifyUrl": "https://open.spotify.com/search/Amstrong%20Sprinkler",
-    "genre": "",
+    "genre": "Electronic, Krautrock, Psychedelic",
     "curators": [
       {
         "user": "Alan.Ongaro",
@@ -7886,12 +7886,12 @@
     "artistUrl": "https://rateyourmusic.com/artist/amstrong",
     "title": "Hot Water Music",
     "year": "2001",
-    "releaseDate": "2001",
-    "cover": "https://cdn.sonemic.net/i/150/w/148f283cea550027d049adbbc1f69d15/1379496",
+    "releaseDate": "01/01/2001",
+    "cover": "https://f4.bcbits.com/img/3963385744_10.jpg",
     "rymUrl": "https://rateyourmusic.com/release/album/amstrong/hot-water-music/",
-    "bandcampUrl": null,
+    "bandcampUrl": "https://valosalo.bandcamp.com/album/amstrong-hot-water-music",
     "spotifyUrl": "https://open.spotify.com/search/Amstrong%20Hot%20Water%20Music",
-    "genre": "",
+    "genre": "Electronic, Krautrock, Psychedelic",
     "curators": [
       {
         "user": "Alan.Ongaro",
@@ -7915,11 +7915,11 @@
     "title": "Lack of You",
     "year": "2005",
     "releaseDate": "22/08/2005",
-    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/5e/25/0e/5e250e05-9bf8-8ea0-70f6-24ca9b47c1e3/193483971094.jpg/600x600bb.jpg",
+    "cover": "https://f4.bcbits.com/img/3424129775_10.jpg",
     "rymUrl": "https://rateyourmusic.com/release/album/amstrong/lack_of_you/",
-    "bandcampUrl": null,
+    "bandcampUrl": "https://dmvb.bandcamp.com/album/lack-of-you-vinyl-album-2022",
     "spotifyUrl": "https://open.spotify.com/search/Amstrong%20Lack%20of%20You",
-    "genre": "",
+    "genre": "Electronic, Krautrock, Psychedelic",
     "curators": [
       {
         "user": "Alan.Ongaro",
@@ -7942,8 +7942,8 @@
     "artistUrl": "https://rateyourmusic.com/artist/archive",
     "title": "Londinium",
     "year": "1996",
-    "releaseDate": "1996",
-    "cover": "https://cdn.sonemic.net/i/150/w/fc90324f816ae43f2c9362f680a6a2c5/14841419",
+    "releaseDate": "01/01/1996",
+    "cover": "https://f4.bcbits.com/img/2810094361_10.jpg",
     "rymUrl": "https://rateyourmusic.com/release/album/archive/londinium/",
     "bandcampUrl": null,
     "spotifyUrl": "https://open.spotify.com/search/Archive%20Londinium",
@@ -7971,9 +7971,9 @@
     "title": "Take My Head",
     "year": "1999",
     "releaseDate": "1999",
-    "cover": "https://cdn.sonemic.net/i/150/w/888df8f6db6d18909b19d5340171ea72/12468249",
+    "cover": "https://f4.bcbits.com/img/1647435447_10.jpg",
     "rymUrl": "https://rateyourmusic.com/release/album/archive/take-my-head/",
-    "bandcampUrl": null,
+    "bandcampUrl": "https://craftrecordings.bandcamp.com/album/take-my-head",
     "spotifyUrl": "https://open.spotify.com/search/Archive%20Take%20My%20Head",
     "genre": "",
     "curators": [
@@ -7998,7 +7998,7 @@
     "artistUrl": "https://rateyourmusic.com/artist/archive",
     "title": "You All Look the Same to Me",
     "year": "2002",
-    "releaseDate": "2002",
+    "releaseDate": "01/01/2002",
     "cover": "https://cdn.sonemic.net/i/150/w/31fc33e4e339f8fe7040a20c6cae1856/1353624",
     "rymUrl": "https://rateyourmusic.com/release/album/archive/you-all-look-the-same-to-me/",
     "bandcampUrl": null,
@@ -8027,11 +8027,11 @@
     "title": "Noise",
     "year": "2004",
     "releaseDate": "28/04/2026",
-    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/56/7d/1f/567d1faa-4caf-16a5-d410-1ab46b589de8/artwork.jpg/600x600bb.jpg",
+    "cover": "https://f4.bcbits.com/img/2692617364_10.jpg",
     "rymUrl": "https://rateyourmusic.com/release/album/archive/noise/",
-    "bandcampUrl": null,
+    "bandcampUrl": "https://slite2x.bandcamp.com/album/circuit-noise-temporary",
     "spotifyUrl": "https://open.spotify.com/search/Archive%20Noise",
-    "genre": "",
+    "genre": "Electronic",
     "curators": [
       {
         "user": "Alan.Ongaro",
@@ -8054,8 +8054,8 @@
     "artistUrl": "https://rateyourmusic.com/artist/archive",
     "title": "Controlling Crowds",
     "year": "2009",
-    "releaseDate": "2009",
-    "cover": "https://cdn.sonemic.net/i/150/w/1bcbbec02c3fb4c82d2660e8c6a72c74/2917492",
+    "releaseDate": "01/01/2009",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/1c/62/87/1c628749-0b5d-283f-4b31-22b3ad51658e/5400863030018_cover.jpg/600x600bb.jpg",
     "rymUrl": "https://rateyourmusic.com/release/album/archive/controlling-crowds/",
     "bandcampUrl": null,
     "spotifyUrl": "https://open.spotify.com/search/Archive%20Controlling%20Crowds",
@@ -8082,7 +8082,7 @@
     "artistUrl": "https://rateyourmusic.com/artist/archive",
     "title": "With Us Until You're Dead",
     "year": "2012",
-    "releaseDate": "2012",
+    "releaseDate": "20/08/2012",
     "cover": "https://cdn.sonemic.net/i/150/w/f4b3a4a2589ae1c81ba94af7ecfc1971/4325761",
     "rymUrl": "https://rateyourmusic.com/release/album/archive/with-us-until-youre-dead/",
     "bandcampUrl": null,
@@ -8110,7 +8110,7 @@
     "artistUrl": "https://rateyourmusic.com/artist/archive",
     "title": "The False Foundation",
     "year": "2016",
-    "releaseDate": "2016",
+    "releaseDate": "07/10/2016",
     "cover": "https://cdn.sonemic.net/i/150/w/f59882470810f0c545b96184992c188e/6272665",
     "rymUrl": "https://rateyourmusic.com/release/album/archive/the-false-foundation/",
     "bandcampUrl": null,
@@ -8138,8 +8138,8 @@
     "artistUrl": "https://rateyourmusic.com/artist/archive",
     "title": "Call to Arms & Angels",
     "year": "2022",
-    "releaseDate": "2022",
-    "cover": "https://cdn.sonemic.net/i/150/w/02eecdf1068d40e6730cfff12ffce1d1/9452249",
+    "releaseDate": "12/03/2013",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/61/7c/f4/617cf40c-8895-d88d-6662-13ed703e49eb/887845291417.jpg/600x600bb.jpg",
     "rymUrl": "https://rateyourmusic.com/release/album/archive/call-to-arms-and-angels/",
     "bandcampUrl": null,
     "spotifyUrl": "https://open.spotify.com/search/Archive%20Call%20to%20Arms%20%26%20Angels",
@@ -8166,8 +8166,8 @@
     "artistUrl": "https://rateyourmusic.com/artist/attica-blues",
     "title": "Attica Blues",
     "year": "1997",
-    "releaseDate": "1997",
-    "cover": "https://cdn.sonemic.net/i/150/w/494438d185c0a42a309332c06e49ea0b/1387605",
+    "releaseDate": "01/01/1972",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/de/f3/a1/def3a1f0-859f-3033-8025-f722bd9a6323/00602465441420.rgb.jpg/600x600bb.jpg",
     "rymUrl": "https://rateyourmusic.com/release/album/attica-blues/attica-blues/",
     "bandcampUrl": null,
     "spotifyUrl": "https://open.spotify.com/search/Attica%20Blues%20Attica%20Blues",
@@ -8222,7 +8222,7 @@
     "artistUrl": "https://rateyourmusic.com/artist/baby-fox",
     "title": "A Normal Family",
     "year": "1996",
-    "releaseDate": "1996",
+    "releaseDate": "01/01/1996",
     "cover": "https://cdn.sonemic.net/i/150/w/6d9bd2f990fc55d6b4fd5381541556c4/2068178",
     "rymUrl": "https://rateyourmusic.com/release/album/baby-fox/a-normal-family/",
     "bandcampUrl": null,
@@ -8250,8 +8250,8 @@
     "artistUrl": "https://rateyourmusic.com/artist/baby-fox",
     "title": "Dum Dum Baby",
     "year": "1998",
-    "releaseDate": "1998",
-    "cover": "https://cdn.sonemic.net/i/150/w/0f509fbfdfba55893b00dec743765b71/1227972",
+    "releaseDate": "01/01/1998",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/55/07/09/550709c5-c293-1af7-4c29-ee56727f052e/5059863132590_cover.jpg/600x600bb.jpg",
     "rymUrl": "https://rateyourmusic.com/release/album/baby-fox/dum-dum-baby/",
     "bandcampUrl": null,
     "spotifyUrl": "https://open.spotify.com/search/Baby%20Fox%20Dum%20Dum%20Baby",
@@ -8278,7 +8278,7 @@
     "artistUrl": "https://rateyourmusic.com/artist/baby_namboos",
     "title": "Ancoats 2 Zambia",
     "year": "1999",
-    "releaseDate": "1999",
+    "releaseDate": "11/01/2000",
     "cover": "https://cdn.sonemic.net/i/150/w/a019a60e9c9401f55a24b2acd0157f97/1472562",
     "rymUrl": "https://rateyourmusic.com/release/album/baby-namboos/ancoats-2-zambia/",
     "bandcampUrl": null,
@@ -8307,9 +8307,9 @@
     "title": "You",
     "year": "1998",
     "releaseDate": "1998",
-    "cover": "https://cdn.sonemic.net/i/150/w/c26a9ff52367774cee3f299686952489/1439868",
+    "cover": "https://f4.bcbits.com/img/3906250712_10.jpg",
     "rymUrl": "https://rateyourmusic.com/release/album/bang-gang/you/",
-    "bandcampUrl": null,
+    "bandcampUrl": "https://banggangband.bandcamp.com/track/another-you",
     "spotifyUrl": "https://open.spotify.com/search/Bang%20Gang%20You",
     "genre": "",
     "curators": [
@@ -8335,11 +8335,11 @@
     "title": "Baxter",
     "year": "1998",
     "releaseDate": "1998",
-    "cover": "https://cdn.sonemic.net/i/150/w/9bfd725a89b1833153a2662b01c222e0/11325103",
+    "cover": "https://f4.bcbits.com/img/0577574359_10.jpg",
     "rymUrl": "https://rateyourmusic.com/release/album/baxter/baxter/",
-    "bandcampUrl": null,
+    "bandcampUrl": "https://baxtermoir.bandcamp.com/album/baxter-moir-45",
     "spotifyUrl": "https://open.spotify.com/search/Baxter%20Baxter",
-    "genre": "",
+    "genre": "Hip Hop",
     "curators": [
       {
         "user": "Alan.Ongaro",
@@ -8362,7 +8362,7 @@
     "artistUrl": "https://rateyourmusic.com/artist/baxter",
     "title": "About This",
     "year": "2002",
-    "releaseDate": "2002",
+    "releaseDate": "01/01/2002",
     "cover": "https://cdn.sonemic.net/i/150/w/141091a887875aa08b5b0a7f60983646/2273647",
     "rymUrl": "https://rateyourmusic.com/release/album/baxter/about-this/",
     "bandcampUrl": null,
@@ -8446,8 +8446,8 @@
     "artistUrl": "https://rateyourmusic.com/artist/bjork",
     "title": "Post",
     "year": "1995",
-    "releaseDate": "1995",
-    "cover": "https://cdn.sonemic.net/i/150/w/523f57dd8cefe35c2a166b4cdf506218/10003396",
+    "releaseDate": "13/06/1995",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/69/62/1c/69621c9a-514f-00cf-1de6-6e49f004fb28/075596174060.jpg/600x600bb.jpg",
     "rymUrl": "https://rateyourmusic.com/release/album/bjork/post/",
     "bandcampUrl": null,
     "spotifyUrl": "https://open.spotify.com/search/Bj%C3%B6rk%20Post",
@@ -8474,8 +8474,8 @@
     "artistUrl": "https://rateyourmusic.com/artist/bjork",
     "title": "Homogenic",
     "year": "1997",
-    "releaseDate": "1997",
-    "cover": "https://cdn.sonemic.net/i/150/w/67273985d7fb327035f6836332fb49c6/8697079",
+    "releaseDate": "22/09/1997",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/12/38/d0/1238d076-0a43-5758-1876-5ab6d256d648/5016958995157.png/600x600bb.jpg",
     "rymUrl": "https://rateyourmusic.com/release/album/bjork/homogenic/",
     "bandcampUrl": null,
     "spotifyUrl": "https://open.spotify.com/search/Bj%C3%B6rk%20Homogenic",
@@ -8530,8 +8530,8 @@
     "artistUrl": "https://rateyourmusic.com/artist/blue_foundation",
     "title": "Sweep of Days",
     "year": "2004",
-    "releaseDate": "2004",
-    "cover": "https://cdn.sonemic.net/i/150/w/ed981b357e9f6d42612ae2b70ffb7262/1474702",
+    "releaseDate": "02/02/2004",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/79/4c/25/794c25af-8200-eed6-7a8e-b731e079f114/5021732543776.jpg/600x600bb.jpg",
     "rymUrl": "https://rateyourmusic.com/release/album/blue-foundation/sweep-of-days/",
     "bandcampUrl": null,
     "spotifyUrl": "https://open.spotify.com/search/Blue%20Foundation%20Sweep%20of%20Days",
@@ -8558,7 +8558,7 @@
     "artistUrl": "https://rateyourmusic.com/artist/blue_foundation",
     "title": "Life of a Ghost",
     "year": "2007",
-    "releaseDate": "2007",
+    "releaseDate": "24/09/2007",
     "cover": "https://cdn.sonemic.net/i/150/w/4975d687e041d2b325e039971ea66f89/2030707",
     "rymUrl": "https://rateyourmusic.com/release/album/blue_foundation/life_of_a_ghost/",
     "bandcampUrl": null,
@@ -8698,7 +8698,7 @@
     "artistUrl": "https://rateyourmusic.com/artist/bowery-electric",
     "title": "Lushlife",
     "year": "2000",
-    "releaseDate": "2000",
+    "releaseDate": "22/02/2000",
     "cover": "https://cdn.sonemic.net/i/150/w/dd67538d24693601673f6f3e64e1b165/2747913",
     "rymUrl": "https://rateyourmusic.com/release/album/bowery-electric/lushlife/",
     "bandcampUrl": null,
@@ -8726,8 +8726,8 @@
     "artistUrl": "https://rateyourmusic.com/artist/bows",
     "title": "Blush",
     "year": "1999",
-    "releaseDate": "1999",
-    "cover": "https://cdn.sonemic.net/i/150/w/c3df0bdddd1ac5a42d8101e7d8609f20/10523328",
+    "releaseDate": "01/01/1999",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/be/de/84/bede8485-637a-1086-1ca1-ad09e18a530e/644918009085.png/600x600bb.jpg",
     "rymUrl": "https://rateyourmusic.com/release/album/bows/blush/",
     "bandcampUrl": null,
     "spotifyUrl": "https://open.spotify.com/search/Bows%20Blush",
@@ -8754,7 +8754,7 @@
     "artistUrl": "https://rateyourmusic.com/artist/bows",
     "title": "Cassidy",
     "year": "2001",
-    "releaseDate": "2001",
+    "releaseDate": "16/04/2001",
     "cover": "https://cdn.sonemic.net/i/150/w/763850d57119d68c7eed72d180115cd8/1261884",
     "rymUrl": "https://rateyourmusic.com/release/album/bows/cassidy/",
     "bandcampUrl": null,
@@ -10266,7 +10266,7 @@
     "artistUrl": "https://rateyourmusic.com/artist/gorillaz",
     "title": "Demon Days",
     "year": "2005",
-    "releaseDate": "2005",
+    "releaseDate": "01/01/2005",
     "cover": "https://cdn.sonemic.net/i/150/w/7f2d477a44c0f44b538b3eb72904ecc6/13167053",
     "rymUrl": "https://rateyourmusic.com/release/album/gorillaz/demon-days/",
     "bandcampUrl": null,
@@ -10322,7 +10322,7 @@
     "artistUrl": "https://rateyourmusic.com/artist/gotan-project",
     "title": "Lunático",
     "year": "2006",
-    "releaseDate": "2006",
+    "releaseDate": "10/04/2006",
     "cover": "https://cdn.sonemic.net/i/150/w/c2b6a5cd9d8fb458bfd18161c458a5ea/2092587",
     "rymUrl": "https://rateyourmusic.com/release/album/gotan-project/lunatico/",
     "bandcampUrl": null,
@@ -10350,7 +10350,7 @@
     "artistUrl": "https://rateyourmusic.com/artist/guitar",
     "title": "Sunkissed",
     "year": "2002",
-    "releaseDate": "2002",
+    "releaseDate": "04/11/2002",
     "cover": "https://cdn.sonemic.net/i/150/w/d85e53521c3fcb0b8765f597267eec2e/14050380",
     "rymUrl": "https://rateyourmusic.com/release/album/guitar/sunkissed/",
     "bandcampUrl": null,
@@ -10471,7 +10471,7 @@
     "artistUrl": "https://rateyourmusic.com/artist/ostraca",
     "title": "Thread",
     "year": "2026",
-    "releaseDate": "2026",
+    "releaseDate": "26/06/2026",
     "cover": "https://cdn.sonemic.net/i/150/w/aa4f68c7248e50d9f3a8a9994d922163/14688738",
     "rymUrl": "https://rateyourmusic.com/release/album/ostraca/thread/",
     "bandcampUrl": null,
@@ -10583,7 +10583,7 @@
     "artistUrl": "https://rateyourmusic.com/artist/chat-pile",
     "title": "Who Loves the Sun",
     "year": "2026",
-    "releaseDate": "2026",
+    "releaseDate": "04/09/2026",
     "cover": "https://f4.bcbits.com/img/1878873385_10.jpg",
     "rymUrl": "https://rateyourmusic.com/release/album/chat-pile/who-loves-the-sun/",
     "bandcampUrl": "https://chatpile.bandcamp.com/album/who-loves-the-sun",
@@ -10815,7 +10815,7 @@
     "artistUrl": "https://rateyourmusic.com/artist/topdown-dialectic",
     "title": "Topdown Dialectic",
     "year": "2026",
-    "releaseDate": "2026",
+    "releaseDate": "28/02/2014",
     "cover": "https://f4.bcbits.com/img/3414026240_10.jpg",
     "rymUrl": "https://rateyourmusic.com/release/album/topdown-dialectic/topdown-dialectic-5/",
     "bandcampUrl": null,
@@ -14712,7 +14712,7 @@
     "artistUrl": "https://rateyourmusic.com/artist/lerado-khalil",
     "title": "Black Flag",
     "year": "2026",
-    "releaseDate": "2026",
+    "releaseDate": "17/04/2026",
     "cover": "https://cdn.sonemic.net/i/150/w/84257fad5c3038b46678cbad1d338b86/14510715",
     "rymUrl": "https://rateyourmusic.com/release/album/lerado-khalil/black-flag/",
     "bandcampUrl": null,
@@ -14964,7 +14964,7 @@
     "artistUrl": "https://rateyourmusic.com/artist/kabeaushe",
     "title": "Iggy Swaggering Ungrateful Incessant Little Peeeaaaaaaa",
     "year": "2026",
-    "releaseDate": "2026",
+    "releaseDate": "26/02/2026",
     "cover": "https://cdn.sonemic.net/i/150/w/3c842ac35fe4fcccd152fd9048d92c1b/14345656",
     "rymUrl": "https://rateyourmusic.com/release/album/kabeaushe/iggy-swaggering-ungrateful-incessant-little-peeeaaaaaaa/",
     "bandcampUrl": null,
@@ -17288,7 +17288,7 @@
     "latestItemId": 0,
     "addedOrder": 644,
     "firstSeen": "2026-11-29T07:00:45.993Z",
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "aaron shaw___and so it is",
@@ -17436,7 +17436,7 @@
     "artistUrl": "https://rateyourmusic.com/artist/alex-albrecht",
     "title": "Hiriketiya",
     "year": "2026",
-    "releaseDate": "2026",
+    "releaseDate": "15/05/2026",
     "cover": "https://cdn.sonemic.net/i/150/w/24e76f30790e739cd9ebba0424c8e2b8/14532187",
     "rymUrl": "https://rateyourmusic.com/release/album/alex-albrecht/hiriketiya/",
     "bandcampUrl": null,
@@ -17464,7 +17464,7 @@
     "artistUrl": "https://rateyourmusic.com/artist/alia-8",
     "title": "Where the Echoes Bloom",
     "year": "2026",
-    "releaseDate": "2026",
+    "releaseDate": "26/06/2026",
     "cover": "https://cdn.sonemic.net/i/150/w/c3da73109b95a192b0137fbb869b1f17/14926588",
     "rymUrl": "https://rateyourmusic.com/release/album/alia/where-the-echoes-bloom/",
     "bandcampUrl": null,
@@ -17492,7 +17492,7 @@
     "artistUrl": "https://rateyourmusic.com/artist/ambidextrous",
     "title": "Idiorrhythmic",
     "year": "2026",
-    "releaseDate": "2026",
+    "releaseDate": "27/05/2026",
     "cover": "https://cdn.sonemic.net/i/150/w/8257d30b3f68dde2725490c32e3cf0da/14658466",
     "rymUrl": "https://rateyourmusic.com/release/album/ambidextrous/idiorrhythmic/",
     "bandcampUrl": null,
@@ -17632,7 +17632,7 @@
     "artistUrl": "https://rateyourmusic.com/artist/aspetuck",
     "title": "Immersion",
     "year": "2026",
-    "releaseDate": "2026",
+    "releaseDate": "15/05/2026",
     "cover": "https://cdn.sonemic.net/i/150/w/93856267cf9f97160da7d3d56c004375/14890681",
     "rymUrl": "https://rateyourmusic.com/release/album/aspetuck/immersion/",
     "bandcampUrl": null,
@@ -17884,7 +17884,7 @@
     "artistUrl": "https://rateyourmusic.com/artist/bvdub",
     "title": "The Catastrophe Machine",
     "year": "2026",
-    "releaseDate": "2026",
+    "releaseDate": "06/03/2026",
     "cover": "https://cdn.sonemic.net/i/150/w/eebaae2f2a7d45f68a82aa69a40fcf7e/14365873",
     "rymUrl": "https://rateyourmusic.com/release/album/bvdub/the-catastrophe-machine/",
     "bandcampUrl": null,
@@ -17968,7 +17968,7 @@
     "artistUrl": "https://rateyourmusic.com/artist/cinna-peyghamy",
     "title": "Music for Tombak & Synth",
     "year": "2026",
-    "releaseDate": "2026",
+    "releaseDate": "05/06/2026",
     "cover": "https://cdn.sonemic.net/i/150/w/8e50491ffaa8ffde74d0a1c264537d95/14528844",
     "rymUrl": "https://rateyourmusic.com/release/album/cinna-peyghamy/music-for-tombak-and-synth/",
     "bandcampUrl": null,
@@ -18080,7 +18080,7 @@
     "artistUrl": "https://rateyourmusic.com/artist/crespi-drum-syndicate",
     "title": "Colada Talk",
     "year": "2026",
-    "releaseDate": "2026",
+    "releaseDate": "06/03/2026",
     "cover": "https://cdn.sonemic.net/i/150/w/0e36d8d1372023b10bed44b0223625b8/14190137",
     "rymUrl": "https://rateyourmusic.com/release/album/crespi-drum-syndicate/colada-talk/",
     "bandcampUrl": null,
@@ -18108,7 +18108,7 @@
     "artistUrl": "https://rateyourmusic.com/artist/cylob",
     "title": "In Dystopia",
     "year": "2026",
-    "releaseDate": "2026",
+    "releaseDate": "27/03/2026",
     "cover": "https://cdn.sonemic.net/i/150/w/b2b4d58a9991b1ec29ca022af1364727/14354518",
     "rymUrl": "https://rateyourmusic.com/release/album/cylob/in-dystopia/",
     "bandcampUrl": null,
@@ -20404,7 +20404,7 @@
     "artistUrl": "https://rateyourmusic.com/artist/placid-angles",
     "title": "Canada",
     "year": "2026",
-    "releaseDate": "2026",
+    "releaseDate": "11/11/2025",
     "cover": "https://cdn.sonemic.net/i/150/w/e4751667e0bbd4a28ddee7bc087ae5fb/13944194",
     "rymUrl": "https://rateyourmusic.com/release/album/placid-angles/canada/",
     "bandcampUrl": null,
@@ -20488,7 +20488,7 @@
     "artistUrl": "https://rateyourmusic.com/artist/rat-7",
     "title": "Home",
     "year": "2026",
-    "releaseDate": "2026",
+    "releaseDate": "07/06/2024",
     "cover": "https://cdn.sonemic.net/i/150/w/89ea675d3bdbadafc4683c6dc0782f67/14206429",
     "rymUrl": "https://rateyourmusic.com/release/album/rat/home/",
     "bandcampUrl": null,
@@ -20796,7 +20796,7 @@
     "artistUrl": "https://rateyourmusic.com/artist/serge-geyzel",
     "title": "The Way to Go",
     "year": "2026",
-    "releaseDate": "2026",
+    "releaseDate": "17/04/2026",
     "cover": "",
     "rymUrl": "https://rateyourmusic.com/release/album/serge-geyzel/the-way-to-go/",
     "bandcampUrl": null,
@@ -20908,7 +20908,7 @@
     "artistUrl": "https://rateyourmusic.com/artist/spirit-level-3",
     "title": "Spirit Level",
     "year": "2026",
-    "releaseDate": "2026",
+    "releaseDate": "01/05/2026",
     "cover": "https://cdn.sonemic.net/i/150/w/b7dd2314ab7d3527d77978adf6b5b007/14584548",
     "rymUrl": "https://rateyourmusic.com/release/album/spirit-level/spirit-level/",
     "bandcampUrl": null,
@@ -20992,7 +20992,7 @@
     "artistUrl": "https://rateyourmusic.com/artist/steve-rachmad",
     "title": "Light and Time",
     "year": "2026",
-    "releaseDate": "2026",
+    "releaseDate": "07/08/2026",
     "cover": "https://cdn.sonemic.net/i/150/w/1207cd02af1d6483e1f1fc623d042c2e/14966839",
     "rymUrl": "https://rateyourmusic.com/release/album/steve-rachmad/light-and-time/",
     "bandcampUrl": null,
@@ -21020,7 +21020,7 @@
     "artistUrl": "https://rateyourmusic.com/artist/submotion_orchestra",
     "title": "Passed Me By",
     "year": "2026",
-    "releaseDate": "2026",
+    "releaseDate": "08/05/2026",
     "cover": "https://cdn.sonemic.net/i/150/w/c684a4e007c4751e9fb6e2d74b75ada8/14221573",
     "rymUrl": "https://rateyourmusic.com/release/album/submotion-orchestra/passed-me-by/",
     "bandcampUrl": null,
@@ -21132,7 +21132,7 @@
     "artistUrl": "https://rateyourmusic.com/artist/those-who-walk-away",
     "title": "Afterlife Requiem",
     "year": "2026",
-    "releaseDate": "2026",
+    "releaseDate": "06/03/2026",
     "cover": "https://cdn.sonemic.net/i/150/w/27c5899d4d93b055dae18ecf8ad23585/14236713",
     "rymUrl": "https://rateyourmusic.com/release/album/those-who-walk-away/afterlife-requiem/",
     "bandcampUrl": null,
